@@ -2,13 +2,52 @@
 
 ## Project Overview
 
-This project demonstrates infrastructure monitoring practices, system health tracking, performance observation, and operational reporting.
+This project demonstrates infrastructure monitoring practices through Linux system health assessments, resource utilization tracking, network connectivity testing, and operational reporting using a LabEx Linux training environment.
+
+## Project Objectives
+
+- Collect and document Linux system health metrics.
+- Monitor CPU, memory, disk utilization, and system load.
+- Evaluate network interface status and connectivity.
+- Identify and document monitoring anomalies.
+- Create an Excel-based monitoring dashboard to summarize operational results.
+
+## Tools and Technologies
+
+- Ubuntu 22.04.4 LTS
+- Linux command-line utilities
+- LabEx Linux Environment
+- Microsoft Excel
+- GitHub
+
+## Monitoring Activities
+
+- Collected CPU, memory, disk, uptime, and system load observations.
+- Compared initial and follow-up system health readings.
+- Evaluated DNS resolution and HTTPS connectivity.
+- Verified network interface status.
+- Documented observed connectivity limitations in the training environment.
+
+## Project Deliverables
+
+- System Health Monitoring worksheet
+- Network Monitoring worksheet
+- Monitoring Dashboard with memory utilization and network test charts
+- Excel-based infrastructure monitoring tracker
 
 ## Skills Demonstrated
 
-- Infrastructure monitoring
-- System health assessment
-- Performance metric tracking
-- Resource utilization monitoring
-- Identifying operational anomalies
-- Monitoring documentation and reporting
+- Linux system monitoring
+- Infrastructure health assessment
+- CPU and memory utilization monitoring
+- Disk usage monitoring
+- Network connectivity troubleshooting
+- Operational documentation and reporting
+- Excel dashboard development
+- GitHub project documentation
+
+## Project Files
+
+[Download Project 2 - Infrastructure Monitoring Tracker.xlsx](Project 2 - Infrastructure Monitoring Tracker.xlsx)
+
+*Note: All monitoring activities were performed in a LabEx training environment. Results represent observed training-environment conditions, not production infrastructure.*
