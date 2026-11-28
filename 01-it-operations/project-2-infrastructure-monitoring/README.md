@@ -48,6 +48,6 @@ This project demonstrates infrastructure monitoring practices through Linux syst
 
 ## Project Files
 
-[Download Project 2 - Infrastructure Monitoring Tracker.xlsx](Project 2 - Infrastructure Monitoring Tracker.xlsx)
+[Download Project 2 - Infrastructure Monitoring Tracker.xlsx](Project%202%20-%20Infrastructure%20Monitoring%20Tracker.xlsx)
 
 *Note: All monitoring activities were performed in a LabEx training environment. Results represent observed training-environment conditions, not production infrastructure.*
