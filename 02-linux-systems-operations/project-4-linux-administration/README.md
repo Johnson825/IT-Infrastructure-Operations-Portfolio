@@ -13,3 +13,42 @@ This project demonstrates foundational Linux server administration skills, inclu
 - Linux system services
 - Basic server administration
 - Technical documentation
+
+## Day 1: Linux System Identification
+
+### Objective
+Identify the Linux operating system, kernel, system architecture, user account, working directory, and command-line shell.
+
+### Environment
+- Platform: LabEx Linux Training Environment
+- Operating System: Ubuntu 22.04.4 LTS
+- Kernel Version: 6.8.0-151-generic
+- Architecture: x86_64
+- Hostname: LabEx container hostname
+
+### System Identification Results
+
+| Command | Result |
+|---|---|
+| `cat /etc/os-release` | Ubuntu 22.04.4 LTS |
+| `uname -r` | 6.8.0-151-generic |
+| `hostname` | 6b1ef2b49ef2ac81a38d9ca0 |
+| `uname -m` | x86_64 |
+| `whoami` | labex |
+| `id` | UID 5000; primary group labex |
+| `pwd` | /home/labex/project |
+| `ls -la` | Confirmed the working directory had no visible project files |
+| `echo $SHELL` | /usr/bin/zsh |
+
+### Skills Practiced
+- Identifying Linux distribution and version
+- Checking kernel information
+- Identifying system architecture
+- Inspecting user and group information
+- Navigating and inspecting directories
+- Identifying the active command-line shell
+
+### Day 1 Outcome
+Successfully completed foundational Linux system identification using command-line utilities in an Ubuntu training environment.
+
+*Environment note: All observations were collected in a simulated LabEx training environment, not a production server.*
