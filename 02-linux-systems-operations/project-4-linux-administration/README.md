@@ -88,3 +88,36 @@ Created an `operations` directory and a server status file.
 Successfully completed a practical Linux file and directory administration exercise in the LabEx Ubuntu training environment.
 
 *All activities were performed in a simulated training environment.*
+## Day 3: Linux File Permissions
+
+### Objective
+Practice inspecting and modifying Linux file permissions.
+
+### Practical Exercise
+
+Inspected and modified permissions on `operations/linux-server-status.txt`.
+
+| Command | Task |
+|---|---|
+| `ls -l` | Inspected existing file permissions |
+| `chmod 600` | Restricted file access to the owner |
+| `ls -l` | Verified updated permissions |
+
+### Permission Results
+
+- Initial permissions: `-rw-rw-r--`
+- Updated permissions: `-rw-------`
+- Owner: Read and write
+- Group: No access
+- Others: No access
+
+### Skills Practiced
+- Understanding Linux permission notation
+- Modifying file permissions with chmod
+- Verifying access permissions
+- Applying basic file security practices
+
+### Day 3 Outcome
+Successfully modified and verified Linux file permissions in the LabEx Ubuntu training environment.
+
+*All activities were performed in a simulated training environment.*
