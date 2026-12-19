@@ -52,3 +52,39 @@ Identify the Linux operating system, kernel, system architecture, user account, 
 Successfully completed foundational Linux system identification using command-line utilities in an Ubuntu training environment.
 
 *Environment note: All observations were collected in a simulated LabEx training environment, not a production server.*
+## Day 2: Linux File and Directory Administration
+
+### Objective
+Practice basic Linux file and directory management using command-line utilities.
+
+### Practical Exercise
+
+Created an `operations` directory and a server status file.
+
+| Command | Task Completed |
+|---|---|
+| `mkdir` | Created an operations directory |
+| `ls -ld` | Verified directory permissions and ownership |
+| `touch` | Created a server status file |
+| `ls -l` | Inspected file details |
+| `echo` | Added a server status message |
+| `cat` | Read and verified file contents |
+| `mv` | Renamed the file |
+
+### Final Result
+- Directory: `operations`
+- File: `linux-server-status.txt`
+- File contents: Linux server status: Operational
+- File size: 33 bytes
+
+### Skills Practiced
+- Linux directory creation and inspection
+- File creation and management
+- Writing and reading file contents
+- Renaming files
+- Basic Linux permissions inspection
+
+### Day 2 Outcome
+Successfully completed a practical Linux file and directory administration exercise in the LabEx Ubuntu training environment.
+
+*All activities were performed in a simulated training environment.*
