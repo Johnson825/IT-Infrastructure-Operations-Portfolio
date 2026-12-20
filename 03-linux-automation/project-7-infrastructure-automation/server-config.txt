@@ -1,0 +1,3 @@
+Server Name: Linux-Server-01
+Operating System: Ubuntu Linux
+Server Status: Operational
